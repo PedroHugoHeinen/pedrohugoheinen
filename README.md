@@ -17,11 +17,6 @@
   </tr>
 </table>
 
-<div style="display: flex; justify-content: center; gap: 10px;">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=pedrohugoheinen&show_icons=true&count_private=true&hide_border=true&title_color=4169E1&icon_color=4169E1&text_color=c9d1d9&bg_color=0d1117" alt="Pedro Hugo GitHub stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrohugoheinen&layout=compact&hide_border=true&title_color=4169E1&text_color=4169E1&bg_color=0d1117"/>
-</div>
-
 ---
 
 ## Tech Stack
