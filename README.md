@@ -12,7 +12,10 @@
       Confira abaixo um pouco da minha experiência e como posso te ajudar! 😎🤓😁
     </td>
     <td style="display: flex; flex-direction: column;">
-      <img src="/assets/images/pedro.jpg" width="200px" />
+      <img src="/assets/images/pedro.png" width="200px" />
+    </td>
+    <td style="display: flex; flex-direction: column;">
+      <img src="/assets/images/heinen.png" width="200px" />
     </td>
   </tr>
 </table>
