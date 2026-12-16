@@ -6,8 +6,11 @@
 
 Apiaí, São Paulo, Brasil · Atendimento 100% remoto
 
-[LinkedIn](https://www.linkedin.com/in/pedrohugoheinen/) · [HEINEN](https://heinen.vercel.app/) · [WhatsApp](https://wa.me/+5515981496186) · [Instagram](https://www.instagram.com/pedrohugoheinen/)
-
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Pessoal-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedrohugoheinen/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Empresa-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/pheinen/)
+[![Website](https://img.shields.io/badge/HEINEN-Website-111111?style=flat-square&logo=vercel&logoColor=white)](https://heinen.vercel.app/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/+5515981496186)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/pedrohugoheinen/)
 </div>
 
 ---
